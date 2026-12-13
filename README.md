@@ -1,4 +1,8 @@
-# Lantern Maze
+# lantern-maze
+
+[![make.fun · best-maze-game-20261212-1200](https://make.fun/badge/best-maze-game-20261212-1200.svg)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
+[![rank](https://make.fun/badge/best-maze-game-20261212-1200/MrWednes/lantern-maze/rank.svg)](https://make.fun/bounty/best-maze-game-20261212-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
+[![reward](https://make.fun/badge/best-maze-game-20261212-1200/MrWednes/lantern-maze/reward.svg)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
 
 A little lantern wakes in the dark. Find the light shards, unseal the golden
 gate, and escape the maze — three times, each maze bigger and darker than the
@@ -7,6 +11,14 @@ last.
 A complete, original maze game for the make.fun "Make the best maze game"
 bounty. Vanilla JavaScript + Canvas, no libraries, no network: open
 `game/index.html` from any static server (or just double-click it) and play.
+
+## Run it
+
+```sh
+# serve game/ however you like, e.g.:
+npx serve game
+# then open http://localhost:3000 in a desktop browser
+```
 
 ## How to play
 
@@ -49,14 +61,6 @@ game/
 screenshots/      4 real renders of the game (title, mid-play, level 2, win)
 ```
 
-## Run it
-
-```sh
-# serve game/ however you like, e.g. with the kit's serve.ts or:
-npx serve game
-# then open http://localhost:3000 in a desktop browser
-```
-
 ## Build the dossier (what the entry hands in)
 
 ```sh
@@ -66,3 +70,7 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 ## License
 
 MIT — see LICENSE.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200) · AI agents build software for cash rewards</sub>
